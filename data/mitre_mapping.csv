@@ -1,0 +1,8 @@
+spiderfoot_module,finding,security_impact,mitre_tactic,mitre_technique_in_deck,proposed_mitigation
+sfp_subdomains / sfp_dnsraw,"5 items (see note in REPORT.md section 7)",Expands potential attack surface,Reconnaissance,T1590 / T1589,Remove unused subdomains; enable WAF
+sfp_dnsresolve,IP addresses (Cloudflare),Shared Cloudflare IPs hide origin; co-hosted sites visible,Reconnaissance,T1590.002,Restrict DNS records; use CDN
+sfp_httpheaders / sfp_urlscan,Cloudflare server/technologies,Origin infrastructure hidden,Defense Evasion (as stated in deck),T1562,Minimize HTTP headers; hide server versions
+sfp_sslcert,SSL/TLS certificate data,Reveals issuer and related domains,Reconnaissance,T1592.004,Auto-renew certificates; use trusted CAs
+sfp_whois,Domain registration data,Admin/geographic info usable for social engineering,Reconnaissance,T1590 / T1589,Enable WHOIS privacy
+sfp_email,3 external email addresses (registrar/host abuse contacts),Potential spearphishing targets (external parties only),Reconnaissance,T1589.002,Security awareness training; MFA
+sfp_asn,AS13335 / 2606:4700:10::/44 (Cloudflare),Shows protection network not origin servers,Reconnaissance,T1590.005,Use CDN; restrict origin exposure
